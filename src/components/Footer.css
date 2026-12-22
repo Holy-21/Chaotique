@@ -1,0 +1,184 @@
+/* =========================================
+   CHAOTIQUE — FOOTER
+========================================= */
+
+.footer {
+  padding: 85px 0 25px;
+  background: var(--chocolate);
+  color: var(--cream);
+}
+
+/* MAIN FOOTER */
+
+.footer-main {
+  display: grid;
+  grid-template-columns: 1.5fr 0.8fr 1fr;
+  gap: 70px;
+  padding-bottom: 75px;
+}
+
+/* BRAND */
+
+.footer-logo {
+  display: inline-block;
+  color: var(--cream);
+  font-family: var(--font-display);
+  font-size: 43px;
+  font-weight: 600;
+  letter-spacing: -2px;
+  text-decoration: none;
+}
+
+.footer-tagline {
+  margin-top: 12px;
+  color: var(--butter);
+  font-family: var(--font-display);
+  font-size: 17px;
+  font-style: italic;
+}
+
+.footer-description {
+  max-width: 310px;
+  margin-top: 25px;
+  color: rgba(248, 243, 234, 0.65);
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+/* LINKS AND CONTACT */
+
+.footer-heading {
+  display: block;
+  margin-bottom: 25px;
+  color: var(--pink);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+.footer-links {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 15px;
+}
+
+.footer-links a,
+.footer-order-link {
+  color: rgba(248, 243, 234, 0.8);
+  font-size: 13px;
+  text-decoration: none;
+  transition: color 0.25s ease;
+}
+
+.footer-links a:hover,
+.footer-order-link:hover {
+  color: var(--butter);
+}
+
+.footer-contact p {
+  max-width: 260px;
+  color: rgba(248, 243, 234, 0.65);
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.footer-order-link {
+  display: inline-block;
+  margin-top: 20px;
+  color: var(--butter);
+  font-weight: 600;
+}
+
+/* BOTTOM BAR */
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding-top: 23px;
+  border-top: 1px solid rgba(248, 243, 234, 0.15);
+}
+
+.footer-bottom p {
+  color: rgba(248, 243, 234, 0.5);
+  font-size: 11px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 850px) {
+  .footer-main {
+    grid-template-columns: 1fr 1fr;
+    gap: 45px;
+  }
+
+  .footer-brand {
+    grid-column: 1 / -1;
+  }
+}
+
+
+@media (max-width: 550px) {
+  .footer {
+    padding: 55px 0 22px;
+  }
+
+  .footer-main {
+    grid-template-columns: 1fr 1fr;
+    gap: 35px 20px;
+    padding-bottom: 40px;
+  }
+
+  .footer-brand {
+    grid-column: 1 / -1;
+  }
+
+  .footer-logo {
+    font-size: 34px;
+  }
+
+  .footer-tagline {
+    font-size: 15px;
+  }
+
+  .footer-description {
+    margin-top: 15px;
+    font-size: 11px;
+  }
+
+  .footer-heading {
+    margin-bottom: 16px;
+    font-size: 9px;
+    letter-spacing: 1.5px;
+  }
+
+  .footer-links {
+    gap: 12px;
+  }
+
+  .footer-links a,
+  .footer-order-link {
+    font-size: 11px;
+  }
+
+  .footer-contact p {
+    font-size: 11px;
+    line-height: 1.7;
+  }
+
+  .footer-order-link {
+    margin-top: 13px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .footer-bottom p {
+    font-size: 9px;
+  }
+}
