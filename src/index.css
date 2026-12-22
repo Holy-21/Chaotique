@@ -22,8 +22,8 @@
   --font-body: 'DM Sans', sans-serif;
 
   /* Layout */
-  --page-width: 1320px;
-  --page-padding: clamp(20px, 5vw, 76px);
+  --page-width: 1180px;
+  --page-padding: clamp(20px, 4vw, 60px);
 
   /* Motion */
   --ease-luxury: cubic-bezier(0.22, 1, 0.36, 1);
@@ -111,7 +111,7 @@ h2 {
 }
 
 .section-padding {
-  padding-block: clamp(76px, 10vw, 140px);
+  padding-block: clamp(65px, 7vw, 105px);
 }
 
 /* Shared buttons */
